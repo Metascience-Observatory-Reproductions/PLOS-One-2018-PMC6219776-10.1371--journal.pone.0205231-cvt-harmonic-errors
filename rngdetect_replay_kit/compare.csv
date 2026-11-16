@@ -1,0 +1,15 @@
+block,index,location,published,rule,generated,diff,claimed
+F1B1,0,"Table 15, row 4, column 5",-2.14,round,-2.1377409163360634,-2.26e-03,1
+F1B1,1,"Table 15, row 5, column 5",-1.62,round,-1.618997388849751,-1.00e-03,1
+F1B1,2,"Table 15, row 6, column 5",-3.89,round,-5.888568323989793,2.00e+00,0
+F1B1,3,"Table 15, row 7, column 5",2.88,round,2.8767605856301968,3.24e-03,0
+F1B1,4,"Table 15, row 8, column 5",0.65,round,0.6503810789123957,-3.81e-04,1
+F1B1,5,"Table 15, row 9, column 5",-1.51,round,-1.5098566383394068,-1.43e-04,1
+F1B1,6,"Table 15, row 10, column 5",2.74,round,2.740597080190456,-5.97e-04,1
+F1B1,7,"Table 15, row 11, column 5",-3.42,round,-3.423032837707396,3.03e-03,1
+F1B1,8,"Table 15, row 12, column 5",-0.2,round,-0.20448489217098179,4.48e-03,1
+F1B1,9,"Table 15, row 13, column 5",-0.48,round,-0.4828940832147159,2.89e-03,1
+F1B1,10,"Table 15, row 14, column 5",0.64,round,0.6384134783310036,1.59e-03,1
+F1B1,11,"Table 15, row 15, column 5",0.63,round,0.6257171932748569,4.28e-03,1
+F1B1,12,"Table 15, row 16, column 5",-1.73,round,-1.729759834648913,-2.40e-04,1
+F1B1,13,"Table 15, row 17, column 5",-0.06,round,-0.06010259239253712,1.03e-04,1

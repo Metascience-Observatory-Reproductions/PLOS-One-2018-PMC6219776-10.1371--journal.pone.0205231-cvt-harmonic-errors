@@ -1,0 +1,15 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_t15_matlab_0,0,"Table 15, row 4, column 5",-2.14%,-2.14,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,1,"Table 15, row 5, column 5",-1.62%,-1.62,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,2,"Table 15, row 6, column 5",-3.89%,-3.89,0.0050000000050000005,round,0.07500000007500002,0,held at the column's bound (clipped)
+F1B1,rng_t15_matlab_0,3,"Table 15, row 7, column 5",2.88%,2.88,0.0050000000050000005,round,0.07500000007500002,0,set aside by the screen's fit
+F1B1,rng_t15_matlab_0,4,"Table 15, row 8, column 5",0.65%,0.65,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,5,"Table 15, row 9, column 5",-1.51%,-1.51,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,6,"Table 15, row 10, column 5",2.74%,2.74,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,7,"Table 15, row 11, column 5",-3.42%,-3.42,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,8,"Table 15, row 12, column 5",-0.20%,-0.2,0.05000000005000001,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,9,"Table 15, row 13, column 5",-0.48%,-0.48,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,10,"Table 15, row 14, column 5",0.64%,0.64,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,11,"Table 15, row 15, column 5",0.63%,0.63,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,12,"Table 15, row 16, column 5",-1.73%,-1.73,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t15_matlab_0,13,"Table 15, row 17, column 5",-0.06%,-0.06,0.0050000000050000005,round,0.07500000007500002,1,
