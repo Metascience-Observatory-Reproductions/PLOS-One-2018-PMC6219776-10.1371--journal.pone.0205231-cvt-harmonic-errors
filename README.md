@@ -12,6 +12,10 @@
 Jian Le, Hao Zhang, Chao Gao, Qian Zhou (School of Electrical Engineering, Wuhan University), "Harmonic voltage measurement error of the capacitor voltage transformer", *PLoS ONE* 13(11): e0205231 (2018).
 DOI: [10.1371/journal.pone.0205231](https://doi.org/10.1371/journal.pone.0205231) · Europe PMC: [PMC6219776](https://europepmc.org/article/PMC/PMC6219776)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 15, "Comparison of the harmonic measurement error.", has one row per harmonic order h = 1–15 and four percentage columns: 35-kV CVT and 500-kV CVT, each "Before correction" and "After correction". Section 8 ("Application of the harmonic measurement error correction method") says:
@@ -174,7 +178,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The authors received no specific funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
